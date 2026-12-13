@@ -1,0 +1,115 @@
+{
+  "hero": {
+    "title": "Currículo",
+    "subtitle": "Versão web do meu currículo profissional. Disponível também para download em PDF."
+  },
+  "downloadPdf": "Baixar PDF",
+  "print": "Imprimir",
+  "sections": {
+    "summary": {
+      "title": "Resumo Profissional",
+      "content": "Engenheiro de Software Sênior com 15+ anos de experiência em desenvolvimento de software, especializado em Backend (C#, .NET, Node.js). Experiência comprovada em arquitetura de microsserviços, modernização de sistemas legados, liderança técnica, mentoria e implementação de práticas DevOps. Atuação em setores como financeiro, construção civil, saúde, transporte público e tecnologia. Entusiasta de Clean Code, SOLID, TDD, Clean Architecture e metodologias ágeis."
+    },
+    "experience": {
+      "title": "Experiência Profissional",
+      "items": [
+        {
+          "company": "NanoCapital",
+          "role": "Engenheiro de Software Sênior",
+          "period": "Jan 2024 — Presente",
+          "location": "Belo Horizonte, MG (Remoto)",
+          "highlights": [
+            "Liderança técnica em modernização de monolito .NET Framework para .NET 8 + microsserviços",
+            "Implementação de observabilidade completa (OpenTelemetry, Prometheus, Grafana)",
+            "Redução de 60% no tempo de deploy com pipelines GitHub Actions otimizados",
+            "Mentoria de 5 desenvolvedores, code reviews e definição de padrões arquiteturais",
+            "Arquitetura de soluções cloud-native em AWS e Azure com Docker/Kubernetes"
+          ]
+        },
+        {
+          "company": "Base2 Tecnologia",
+          "role": "Especialista FullStack",
+          "period": "Set 2022 — Out 2023",
+          "location": "Belo Horizonte, MG",
+          "highlights": [
+            "Desenvolvimento de 4 microsserviços para integração com SPTRANS (bilhetagem SP)",
+            "Otimização de queries SQL reduzindo tempo de resposta em 70%",
+            "Implementação de suíte de testes automatizados (cobertura 85%+ com xUnit)",
+            "Migração de banco de dados Oracle para PostgreSQL",
+            "Containerização de aplicações legadas com Docker"
+          ]
+        },
+        {
+          "company": "Direcional Engenharia",
+          "role": "Analista de Sistemas Sênior / .NET Developer Sênior",
+          "period": "Out 2021 — Mai 2022",
+          "location": "Belo Horizonte, MG",
+          "highlights": [
+            "Refatoração do módulo de folha de pagamento (redução de 40% em bugs reportados)",
+            "Integração completa com eSocial e EFD-Reinf (obrigações fiscais brasileiras)",
+            "Desenvolvimento de dashboards gerenciais com Power BI",
+            "Liderança técnica de equipe de 4 desenvolvedores (code reviews, pair programming)",
+            "Manutenção e evolução de ERP integrado com RM e MASTERMAQ"
+          ]
+        },
+        {
+          "company": "Bee IT - Sistemas de Saúde",
+          "role": ".NET Developer",
+          "period": "Jun 2021 — Nov 2021",
+          "location": "Belo Horizonte, MG",
+          "highlights": [
+            "Desenvolvimento de módulo de agendamento cirúrgico e gestão de leitos",
+            "Integração HL7 com equipamentos de monitoramento multiparâmetro",
+            "Otimização de performance em consultas complexas de prontuário eletrônico",
+            "Implementação de testes de integração para fluxos críticos hospitalares"
+          ]
+        }
+      ]
+    },
+    "education": {
+      "title": "Formação Acadêmica",
+      "items": [
+        {
+          "degree": "Bacharelado em Ciência da Computação",
+          "institution": "Universidade",
+          "year": "2010",
+          "details": "Ênfase em Engenharia de Software e Banco de Dados"
+        },
+        {
+          "degree": "Pós-graduação em Arquitetura de Software",
+          "institution": "Instituição",
+          "year": "2015",
+          "details": "Foco em sistemas distribuídos, microsserviços e cloud computing"
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certificações",
+      "items": [
+        "AWS Certified Solutions Architect – Associate",
+        "Microsoft Certified: Azure Fundamentals (AZ-900)",
+        "Scrum Master Certified (SMC)",
+        "ITIL 4 Foundation",
+        "Entity Framework Core – Advanced"
+      ]
+    },
+    "technicalSkills": {
+      "title": "Competências Técnicas",
+      "categories": [
+        { "category": "Linguagens", "skills": "C#, .NET, TypeScript, JavaScript, Java, PHP, Python, SQL" },
+        { "category": "Frameworks", "skills": "ASP.NET Core, Entity Framework, NEST JS, React, Angular, Node.js" },
+        { "category": "Bancos de Dados", "skills": "SQL Server, PostgreSQL, MySQL, Oracle, MongoDB, MariaDB, Redis" },
+        { "category": "Cloud & DevOps", "skills": "AWS, Azure, Docker, Kubernetes, GitHub Actions, Azure DevOps, CI/CD" },
+        { "category": "Metodologias", "skills": "Scrum, Kanban, TDD, Clean Architecture, SOLID, Design Patterns, ITIL" },
+        { "category": "Ferramentas", "skills": "Git, GitLab, Jira, Figma, VS Code, Rider, Postman, Swagger" }
+      ]
+    },
+    "languages": {
+      "title": "Idiomas",
+      "items": [
+        { "language": "Português", "level": "Nativo" },
+        { "language": "Inglês", "level": "Avançado (Técnico/Conversação)" }
+      ]
+    }
+  }
+}

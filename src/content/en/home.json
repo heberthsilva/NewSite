@@ -1,0 +1,26 @@
+{
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Heberth Silva",
+    "title": "FullStack Developer",
+    "subtitle": "Backend Specialist (C#, .NET, Node.js) with 15+ years of software development experience. Senior Software Engineer at NanoCapital, passionate about technology, clean architecture, and best practices.",
+    "ctaPrimary": "View Projects",
+    "ctaSecondary": "Get in Touch",
+    "scrollHint": "Scroll to learn more"
+  },
+  "stats": [
+    { "value": "15+", "label": "Years Experience" },
+    { "value": "100+", "label": "Projects Delivered" },
+    { "value": "18", "label": "GitHub Repositories" },
+    { "value": "820+", "label": "LinkedIn Followers" }
+  ],
+  "featuredProjects": {
+    "title": "Featured Projects",
+    "subtitle": "A selection of my most relevant work",
+    "viewAll": "View All Projects"
+  },
+  "skillsHighlight": {
+    "title": "Core Technologies",
+    "subtitle": "Technologies I use daily"
+  }
+}

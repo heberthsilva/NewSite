@@ -1,0 +1,76 @@
+{
+  "hero": {
+    "title": "Meus Projetos",
+    "subtitle": "Projetos selecionados que demonstram minha experiência técnica e capacidade de entrega"
+  },
+  "filters": {
+    "all": "Todos",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "fullstack": "FullStack",
+    "devops": "DevOps",
+    "study": "Estudos"
+  },
+  "projects": [
+    {
+      "id": "crud-cep-csharp",
+      "title": "CRUD CEP C#",
+      "description": "CRUD Imobiliário com busca por CEP integrado a APIs externas. Sistema completo de gestão de imóveis com validação de endereços via ViaCEP.",
+      "longDescription": "Aplicação desktop/web para gestão imobiliária com integração à API ViaCEP para preenchimento automático de endereços. Inclui CRUD completo de imóveis, validação de dados, interface responsiva e relatórios.",
+      "tech": ["C#", ".NET", "ViaCEP API", "SQL Server", "Entity Framework"],
+      "category": "backend",
+      "github": "https://github.com/heberthsilva/CRUD_CEP_CSharp",
+      "demo": null,
+      "featured": true,
+      "year": "2023"
+    },
+    {
+      "id": "sptrans-service",
+      "title": "SPTRANS Service",
+      "description": "Serviço responsável por consumir endpoints da SPTRANS e gerenciar pedidos (CRUD SPTRANS). Integração com sistema de bilhetagem eletrônica de São Paulo.",
+      "longDescription": "Microserviço para integração com a API da SPTRANS (São Paulo Transporte). Gerencia consumo de endpoints, validação de pedidos, sincronização de status e tratamento de erros. Implementa retry policies, circuit breaker e logging estruturado.",
+      "tech": ["C#", ".NET", "SPTRANS API", "REST", "Docker", "SQL Server"],
+      "category": "backend",
+      "github": "https://github.com/heberthsilva/sptrans-service",
+      "demo": null,
+      "featured": true,
+      "year": "2023"
+    },
+    {
+      "id": "servico-confirma-recarga",
+      "title": "Confirma Recarga SPTRANS",
+      "description": "Serviço responsável por verificar pedidos gerados no sistema da SPTRANS e atualizar base de dados com os novos status.",
+      "longDescription": "Serviço de background para confirmação de recargas no sistema SPTRANS. Processa filas de pedidos, verifica status junto à API, atualiza banco de dados local e notifica sistemas dependentes. Implementa idempotência e monitoramento de saúde.",
+      "tech": ["C#", ".NET", "SPTRANS API", "Background Services", "PostgreSQL", "RabbitMQ"],
+      "category": "backend",
+      "github": "https://github.com/heberthsilva/ServicoConfirmaRecargaSpTrans",
+      "demo": null,
+      "featured": true,
+      "year": "2023"
+    },
+    {
+      "id": "sptrans-api",
+      "title": "SPTRANS API",
+      "description": "API para integração com sistema de bilhetagem eletrônica SPTRANS. Endpoints para consulta de linhas, itinerários e status de cartões.",
+      "longDescription": "Wrapper API sobre os endpoints oficiais da SPTRANS, fornecendo interface simplificada, cache inteligente, rate limiting e documentação Swagger. Facilita integração de terceiros com o sistema de transporte público de SP.",
+      "tech": ["C#", "ASP.NET Core", "Swagger", "Redis", "Docker"],
+      "category": "backend",
+      "github": "https://github.com/heberthsilva/SPTRANS-API",
+      "demo": null,
+      "featured": false,
+      "year": "2022"
+    },
+    {
+      "id": "dio-python-django",
+      "title": "Python & Django Studies",
+      "description": "Repositório de estudos sobre Python e Django. Exercícios, projetos práticos e anotações do curso da DIO.",
+      "longDescription": "Coleção de projetos de estudo cobrindo fundamentos de Python, Django ORM, Django REST Framework, autenticação, testes, deploy e boas práticas. Serve como referência pessoal e portfólio de aprendizado contínuo.",
+      "tech": ["Python", "Django", "Django REST Framework", "PostgreSQL", "Docker"],
+      "category": "study",
+      "github": "https://github.com/heberthsilva/DIO---Desenvolvimento-Web-com-Python-e-Django",
+      "demo": null,
+      "featured": false,
+      "year": "2022"
+    }
+  ]
+}

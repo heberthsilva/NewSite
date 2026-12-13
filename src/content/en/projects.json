@@ -1,0 +1,76 @@
+{
+  "hero": {
+    "title": "My Projects",
+    "subtitle": "Selected projects demonstrating my technical experience and delivery capability"
+  },
+  "filters": {
+    "all": "All",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "fullstack": "FullStack",
+    "devops": "DevOps",
+    "study": "Studies"
+  },
+  "projects": [
+    {
+      "id": "crud-cep-csharp",
+      "title": "CRUD CEP C#",
+      "description": "Real estate CRUD with ZIP code lookup via external APIs. Complete property management system with address validation via ViaCEP.",
+      "longDescription": "Desktop/web application for real estate management with ViaCEP API integration for automatic address filling. Includes complete property CRUD, data validation, responsive interface, and reports.",
+      "tech": ["C#", ".NET", "ViaCEP API", "SQL Server", "Entity Framework"],
+      "category": "backend",
+      "github": "https://github.com/heberthsilva/CRUD_CEP_CSharp",
+      "demo": null,
+      "featured": true,
+      "year": "2023"
+    },
+    {
+      "id": "sptrans-service",
+      "title": "SPTRANS Service",
+      "description": "Service responsible for consuming SPTRANS endpoints and managing orders (SPTRANS CRUD). Integration with São Paulo's electronic ticketing system.",
+      "longDescription": "Microservice for integration with SPTRANS API (São Paulo Transporte). Manages endpoint consumption, order validation, status synchronization, and error handling. Implements retry policies, circuit breaker, and structured logging.",
+      "tech": ["C#", ".NET", "SPTRANS API", "REST", "Docker", "SQL Server"],
+      "category": "backend",
+      "github": "https://github.com/heberthsilva/sptrans-service",
+      "demo": null,
+      "featured": true,
+      "year": "2023"
+    },
+    {
+      "id": "servico-confirma-recarga",
+      "title": "SPTRANS Recharge Confirmation",
+      "description": "Service responsible for verifying orders generated in the SPTRANS system and updating the database with new statuses.",
+      "longDescription": "Background service for recharge confirmation in the SPTRANS system. Processes order queues, verifies status via API, updates local database, and notifies dependent systems. Implements idempotency and health monitoring.",
+      "tech": ["C#", ".NET", "SPTRANS API", "Background Services", "PostgreSQL", "RabbitMQ"],
+      "category": "backend",
+      "github": "https://github.com/heberthsilva/ServicoConfirmaRecargaSpTrans",
+      "demo": null,
+      "featured": true,
+      "year": "2023"
+    },
+    {
+      "id": "sptrans-api",
+      "title": "SPTRANS API",
+      "description": "API for integration with SPTRANS electronic ticketing system. Endpoints for querying lines, itineraries, and card status.",
+      "longDescription": "Wrapper API over official SPTRANS endpoints, providing simplified interface, intelligent caching, rate limiting, and Swagger documentation. Facilitates third-party integration with São Paulo's public transport system.",
+      "tech": ["C#", "ASP.NET Core", "Swagger", "Redis", "Docker"],
+      "category": "backend",
+      "github": "https://github.com/heberthsilva/SPTRANS-API",
+      "demo": null,
+      "featured": false,
+      "year": "2022"
+    },
+    {
+      "id": "dio-python-django",
+      "title": "Python & Django Studies",
+      "description": "Repository of studies on Python and Django. Exercises, practical projects, and notes from DIO course.",
+      "longDescription": "Collection of study projects covering Python fundamentals, Django ORM, Django REST Framework, authentication, testing, deployment, and best practices. Serves as personal reference and continuous learning portfolio.",
+      "tech": ["Python", "Django", "Django REST Framework", "PostgreSQL", "Docker"],
+      "category": "study",
+      "github": "https://github.com/heberthsilva/DIO---Desenvolvimento-Web-com-Python-e-Django",
+      "demo": null,
+      "featured": false,
+      "year": "2022"
+    }
+  ]
+}

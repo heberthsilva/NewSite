@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "title": "Entre em Contato",
+    "subtitle": "Estou sempre aberto a novas oportunidades e conversas técnicas. Vamos conversar?"
+  },
+  "form": {
+    "title": "Envie uma Mensagem",
+    "success": "Mensagem enviada com sucesso! Retornarei em breve.",
+    "error": "Erro ao enviar mensagem. Tente novamente ou use um dos contatos diretos."
+  },
+  "directContact": {
+    "title": "Contatos Diretos",
+    "items": [
+      {
+        "type": "email",
+        "label": "E-mail",
+        "value": "heberth.silva@live.com",
+        "href": "mailto:heberth.silva@live.com",
+        "icon": "mail"
+      },
+      {
+        "type": "phone",
+        "label": "WhatsApp",
+        "value": "+55 (31) 9 9788-7263",
+        "href": "https://wa.me/5531997887263",
+        "icon": "phone"
+      },
+      {
+        "type": "linkedin",
+        "label": "LinkedIn",
+        "value": "linkedin.com/in/heberthsilva",
+        "href": "https://linkedin.com/in/heberthsilva",
+        "icon": "linkedin"
+      },
+      {
+        "type": "github",
+        "label": "GitHub",
+        "value": "github.com/heberthsilva",
+        "href": "https://github.com/heberthsilva",
+        "icon": "github"
+      }
+    ]
+  },
+  "availability": {
+    "title": "Disponibilidade",
+    "status": "Aberto a oportunidades",
+    "details": [
+      "Full-time (CLT/PJ)",
+      "Freelance / Consultoria",
+      "Mentoria técnica",
+      "Code review / Arquitetura"
+    ],
+    "location": "Belo Horizonte, MG — Remoto (Brasil/Exterior)",
+    "timezone": "GMT-3 (BRT)"
+  }
+}

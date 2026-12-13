@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "title": "Experiência Profissional",
+    "subtitle": "Minha trajetória profissional nas principais empresas e projetos"
+  },
+  "timeline": [
+    {
+      "id": "nanocapital",
+      "company": "NanoCapital",
+      "role": "Engenheiro de Software Sênior",
+      "period": "Jan 2024 — Presente",
+      "location": "Belo Horizonte, MG (Remoto)",
+      "type": "full-time",
+      "description": "Liderança técnica em projetos de modernização de sistemas legados, arquitetura de microsserviços, mentoria de desenvolvedores e implementação de pipelines CI/CD.",
+      "achievements": [
+        "Migração de monolito .NET Framework para .NET 8 + microsserviços",
+        "Implementação de observabilidade com OpenTelemetry, Prometheus e Grafana",
+        "Redução de 60% no tempo de deploy com novos pipelines GitHub Actions",
+        "Mentoria de 5 desenvolvedores júnior/pleno"
+      ],
+      "tech": ["C#", ".NET 8", "Docker", "Kubernetes", "AWS", "Azure", "GitHub Actions", "PostgreSQL", "RabbitMQ"]
+    },
+    {
+      "id": "base2",
+      "company": "Base2 Tecnologia",
+      "role": "Especialista FullStack",
+      "period": "Set 2022 — Out 2023",
+      "location": "Belo Horizonte, MG",
+      "type": "full-time",
+      "description": "Desenvolvimento e manutenção de sistemas para o setor público (SPTRANS), integração com APIs governamentais, otimização de performance e modernização de stack.",
+      "achievements": [
+        "Desenvolvimento de 4 microserviços para integração SPTRANS",
+        "Otimização de queries reduzindo tempo de resposta em 70%",
+        "Implementação de testes automatizados (cobertura 85%+)",
+        "Migração de banco Oracle para PostgreSQL"
+      ],
+      "tech": ["C#", ".NET 6", "PostgreSQL", "Docker", "RabbitMQ", "SPTRANS API", "xUnit", "Redis"]
+    },
+    {
+      "id": "direcional",
+      "company": "Direcional Engenharia",
+      "role": "Analista de Sistemas Sênior / .NET Developer Sênior",
+      "period": "Out 2021 — Mai 2022",
+      "location": "Belo Horizonte, MG",
+      "type": "full-time",
+      "description": "Desenvolvimento de sistemas ERP para construção civil, integração com RM, MASTERMAQ, gestão de folha de pagamento, módulos financeiro e fiscal.",
+      "achievements": [
+        "Refatoração do módulo de folha de pagamento (redução 40% bugs)",
+        "Integração com eSocial e EFD-Reinf",
+        "Implementação de relatórios gerenciais com Power BI",
+        "Liderança técnica de equipe de 4 desenvolvedores"
+      ],
+      "tech": ["C#", ".NET Framework 4.8", "SQL Server", "RM", "MASTERMAQ", "Power BI", "TFS"]
+    },
+    {
+      "id": "bee-it",
+      "company": "Bee IT - Sistemas de Saúde",
+      "role": ".NET Developer",
+      "period": "Jun 2021 — Nov 2021",
+      "location": "Belo Horizonte, MG",
+      "type": "full-time",
+      "description": "Desenvolvimento de sistemas hospitalares, prontuário eletrônico, gestão de leitos, integração com equipamentos médicos e padrões HL7.",
+      "achievements": [
+        "Desenvolvimento de módulo de agendamento cirúrgico",
+        "Integração HL7 com equipamentos de monitoramento",
+        "Otimização de performance em consultas complexas"
+      ],
+      "tech": ["C#", ".NET Core 3.1", "SQL Server", "HL7", "Entity Framework Core"]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+name: Improvement / Refactor
+description: Suggest a code improvement, refactor, or technical debt reduction
+title: "[IMPROVEMENT]: "
+labels: ["improvement", "refactor", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement! This could be a refactor, performance optimization, code quality improvement, or technical debt reduction.
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Current State
+      description: What is the current implementation or situation?
+      placeholder: "Currently, the code does X..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed Improvement
+      description: What would you like to change and why?
+      placeholder: "I propose to refactor X to Y because..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Benefits
+      description: What are the expected benefits? (Performance, maintainability, readability, etc.)
+      placeholder: "- Reduced bundle size\n- Better performance\n- Easier to maintain\n- etc."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the codebase?
+      options:
+        - Components (UI)
+        - Pages / Routing
+        - i18n / Translations
+        - Styling / Tailwind
+        - TypeScript / Types
+        - Testing
+        - CI/CD
+        - Build / Config
+        - Documentation
+        - Dependencies
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: effort
+    attributes:
+      label: Estimated Effort
+      description: How much work do you estimate this will take?
+      options:
+        - XS - < 1 hour
+        - S - 1-4 hours
+        - M - 1-2 days
+        - L - 3-5 days
+        - XL - 1+ weeks
+    validations:
+      required: true
+
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk Level
+      description: What's the risk of introducing regressions?
+      options:
+        - Low - Isolated change, well-tested
+        - Medium - Some risk, needs careful testing
+        - High - Core functionality, high regression risk
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: requirements
+    attributes:
+      label: Requirements
+      options:
+        - label: Includes tests (unit/integration/E2E)
+        - label: Updates documentation if needed
+        - label: No breaking changes to public APIs
+        - label: Passes all CI checks
+        - label: Performance impact measured (if applicable)

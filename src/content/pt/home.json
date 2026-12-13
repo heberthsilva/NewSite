@@ -1,0 +1,26 @@
+{
+  "hero": {
+    "greeting": "Olá, sou",
+    "name": "Heberth Silva",
+    "title": "Desenvolvedor FullStack",
+    "subtitle": "Especialista em Backend (C#, .NET, Node.js) com 15+ anos de experiência em desenvolvimento de software. Engenheiro de Software Sênior na NanoCapital, apaixonado por tecnologia, arquitetura limpa e boas práticas.",
+    "ctaPrimary": "Ver Projetos",
+    "ctaSecondary": "Entrar em Contato",
+    "scrollHint": "Role para conhecer mais"
+  },
+  "stats": [
+    { "value": "15+", "label": "Anos de Experiência" },
+    { "value": "100+", "label": "Projetos Entregues" },
+    { "value": "18", "label": "Repositórios no GitHub" },
+    { "value": "820+", "label": "Seguidores no LinkedIn" }
+  ],
+  "featuredProjects": {
+    "title": "Projetos em Destaque",
+    "subtitle": "Uma seleção dos meus trabalhos mais relevantes",
+    "viewAll": "Ver Todos os Projetos"
+  },
+  "skillsHighlight": {
+    "title": "Principais Tecnologias",
+    "subtitle": "Tecnologias que uso no dia a dia"
+  }
+}

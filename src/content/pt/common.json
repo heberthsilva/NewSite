@@ -1,0 +1,47 @@
+{
+  "navigation": {
+    "home": "Início",
+    "about": "Sobre",
+    "projects": "Projetos",
+    "skills": "Habilidades",
+    "experience": "Experiência",
+    "contact": "Contato",
+    "resume": "Currículo"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados",
+    "builtWith": "Construído com",
+    "deployedOn": "Deploy em"
+  },
+  "buttons": {
+    "viewProject": "Ver Projeto",
+    "viewCode": "Ver Código",
+    "contactMe": "Entre em Contato",
+    "downloadResume": "Baixar Currículo",
+    "viewResume": "Ver Currículo",
+    "sendMessage": "Enviar Mensagem",
+    "loading": "Enviando...",
+    "success": "Enviado!",
+    "error": "Erro ao enviar"
+  },
+  "labels": {
+    "name": "Nome",
+    "email": "E-mail",
+    "subject": "Assunto",
+    "message": "Mensagem",
+    "required": "Obrigatório"
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema"
+  },
+  "language": {
+    "pt": "Português",
+    "en": "Inglês"
+  },
+  "seo": {
+    "title": "Heberth Silva - Desenvolvedor FullStack",
+    "description": "Desenvolvedor FullStack especializado em Backend (C#, .NET, Node.js) com 15+ anos de experiência. Engenheiro de Software Sênior na NanoCapital."
+  }
+}

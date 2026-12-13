@@ -1,0 +1,40 @@
+{
+  "hero": {
+    "title": "Sobre Mim",
+    "subtitle": "Conheça minha trajetória, valores e o que me move como desenvolvedor"
+  },
+  "bio": {
+    "title": "Minha História",
+    "paragraphs": [
+      "Sou Heberth Fernandes da Silva, Engenheiro de Software Sênior com mais de 15 anos de experiência em desenvolvimento de software. Minha jornada começou com curiosidade sobre como as coisas funcionam por trás das telas e evoluiu para uma carreira dedicada a construir sistemas robustos, escaláveis e de alto desempenho.",
+      "Atualmente atuo na NanoCapital, onde lidero iniciativas técnicas e contribuo com arquitetura de sistemas, mentoria de equipe e entrega contínua de valor. Minha especialidade é o desenvolvimento Backend com C#, .NET e Node.js, mas mantenho habilidades sólidas em Frontend (React, Angular) e DevOps (AWS, Azure, Docker, Kubernetes).",
+      "Acredito que bom software nasce de: código limpo e bem testado, comunicação clara, aprendizado contínuo e empatia pelo usuário final. Sou entusiasta de metodologias ágeis (Scrum, Kanban), princípios SOLID, Design Patterns, TDD e Clean Architecture."
+    ]
+  },
+  "values": {
+    "title": "Meus Valores",
+    "items": [
+      { "title": "Qualidade", "description": "Código limpo, testável e manutenível" },
+      { "title": "Aprendizado Contínuo", "description": "Sempre buscando novas tecnologias e melhores práticas" },
+      { "title": "Colaboração", "description": "Trabalho em equipe, mentoria e compartilhamento de conhecimento" },
+      { "title": "Entrega de Valor", "description": "Foco no resultado real para o negócio e usuário" }
+    ]
+  },
+  "education": {
+    "title": "Formação",
+    "items": [
+      { "degree": "Bacharelado em Ciência da Computação", "institution": "Universidade", "year": "2010" },
+      { "degree": "Pós-graduação em Arquitetura de Software", "institution": "Instituição", "year": "2015" }
+    ]
+  },
+  "certifications": {
+    "title": "Certificações e Conquistas",
+    "items": [
+      "AWS Certified Solutions Architect",
+      "Azure Fundamentals (AZ-900)",
+      "Scrum Master Certified",
+      "ITIL Foundation",
+      "Semi-finalista em competição de desenvolvimento"
+    ]
+  }
+}

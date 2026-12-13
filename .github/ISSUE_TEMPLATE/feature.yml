@@ -1,0 +1,90 @@
+name: Feature Request
+description: Suggest a new feature or enhancement
+title: "[FEATURE]: "
+labels: ["feature", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a new feature! Please fill out the sections below.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What problem does this feature solve? What user need does it address?
+      placeholder: "As a [user type], I want to [action] so that [benefit]..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature you'd like to see implemented.
+      placeholder: "I'd like to see..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered any alternative solutions or workarounds?
+      placeholder: "I've also considered..."
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: How important is this feature?
+      options:
+        - Low - Nice to have
+        - Medium - Should have
+        - High - Must have
+        - Critical - Blocking release
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the site does this affect?
+      options:
+        - Home / Hero
+        - About
+        - Projects
+        - Skills
+        - Experience
+        - Contact
+        - Resume
+        - Navigation / Layout
+        - i18n / Translations
+        - Theme / Dark Mode
+        - SEO / Performance
+        - Accessibility
+        - CI/CD / Deployment
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: mockups
+    attributes:
+      label: Mockups / References
+      description: Attach any mockups, sketches, or reference links (Figma, Dribbble, etc.)
+      placeholder: "Drag and drop images here, or paste links..."
+
+  - type: checkboxes
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Define what "done" looks like for this feature
+      options:
+        - label: Feature works on all supported browsers
+        - feature works on mobile and desktop
+        - feature is accessible (WCAG 2.1 AA)
+        - feature has tests (unit/E2E)
+        - feature is documented
+        - translations added for PT and EN

@@ -1,0 +1,40 @@
+{
+  "hero": {
+    "title": "About Me",
+    "subtitle": "Learn about my journey, values, and what drives me as a developer"
+  },
+  "bio": {
+    "title": "My Story",
+    "paragraphs": [
+      "I'm Heberth Fernandes da Silva, a Senior Software Engineer with 15+ years of software development experience. My journey started with curiosity about how things work behind the screens and evolved into a career dedicated to building robust, scalable, and high-performance systems.",
+      "Currently working at NanoCapital, where I lead technical initiatives and contribute to system architecture, team mentoring, and continuous value delivery. My specialty is Backend development with C#, .NET, and Node.js, but I maintain solid skills in Frontend (React, Angular) and DevOps (AWS, Azure, Docker, Kubernetes).",
+      "I believe great software is born from: clean and well-tested code, clear communication, continuous learning, and empathy for the end user. I'm an enthusiast of agile methodologies (Scrum, Kanban), SOLID principles, Design Patterns, TDD, and Clean Architecture."
+    ]
+  },
+  "values": {
+    "title": "My Values",
+    "items": [
+      { "title": "Quality", "description": "Clean, testable, and maintainable code" },
+      { "title": "Continuous Learning", "description": "Always seeking new technologies and best practices" },
+      { "title": "Collaboration", "description": "Teamwork, mentoring, and knowledge sharing" },
+      { "title": "Value Delivery", "description": "Focus on real results for business and users" }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      { "degree": "Bachelor's in Computer Science", "institution": "University", "year": "2010" },
+      { "degree": "Postgraduate in Software Architecture", "institution": "Institution", "year": "2015" }
+    ]
+  },
+  "certifications": {
+    "title": "Certifications & Achievements",
+    "items": [
+      "AWS Certified Solutions Architect",
+      "Azure Fundamentals (AZ-900)",
+      "Scrum Master Certified",
+      "ITIL Foundation",
+      "Semi-finalist in development competition"
+    ]
+  }
+}
