@@ -1,6 +1,14 @@
 import { Metadata } from 'next';
-import { getTranslations } from 'next-intl/server';
+import ptMessages from '@/messages/pt.json';
+import enMessages from '@/messages/en.json';
 import ExperiencePage from '@/components/pages/ExperiencePage';
+
+const messages: Record<string, typeof ptMessages> = {
+  pt: ptMessages,
+  en: enMessages,
+};
+
+export const dynamic = 'force-static';
 
 export async function generateStaticParams() {
   return [{ locale: 'pt' }, { locale: 'en' }];
@@ -12,9 +20,9 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'common.seo' });
+  const seo = messages[locale as 'pt' | 'en'].common.seo;
   return {
-    title: `Experience | ${t('title')}`,
+    title: `Experience | ${seo.title}`,
     description:
       'Professional experience of Heberth Silva - Senior Software Engineer at NanoCapital, FullStack Specialist at Base2, and more.',
     alternates: {

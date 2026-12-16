@@ -17,13 +17,11 @@ module.exports = {
   changefreq: 'monthly',
   priority: 0.7,
   lastmod: new Date().toISOString(),
-  alternateRefs: {
-    canonical: 'https://heberthsilva.com',
-    languages: {
-      pt: 'https://heberthsilva.com/pt',
-      en: 'https://heberthsilva.com/en'
-    }
-  },
+  alternateRefs: [
+    { href: 'https://heberthsilva.com', hreflang: 'x-default' },
+    { href: 'https://heberthsilva.com/pt', hreflang: 'pt' },
+    { href: 'https://heberthsilva.com/en', hreflang: 'en' }
+  ],
   transform: async (config, path) => {
     const priority = path === '/' ? 1.0 : 0.8
     const changefreq = path === '/' ? 'weekly' : 'monthly'
@@ -33,13 +31,11 @@ module.exports = {
       changefreq,
       priority,
       lastmod: config.lastmod,
-      alternateRefs: {
-        canonical: 'https://heberthsilva.com',
-        languages: {
-          pt: `https://heberthsilva.com/pt${path}`,
-          en: `https://heberthsilva.com/en${path}`
-        }
-      }
+      alternateRefs: [
+        { href: `https://heberthsilva.com${path}`, hreflang: 'x-default' },
+        { href: `https://heberthsilva.com/pt${path}`, hreflang: 'pt' },
+        { href: `https://heberthsilva.com/en${path}`, hreflang: 'en' }
+      ]
     }
   }
 }

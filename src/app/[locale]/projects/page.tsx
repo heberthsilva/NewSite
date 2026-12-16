@@ -1,6 +1,14 @@
 import { Metadata } from 'next';
-import { getTranslations } from 'next-intl/server';
+import ptMessages from '@/messages/pt.json';
+import enMessages from '@/messages/en.json';
 import ProjectsPage from '@/components/pages/ProjectsPage';
+
+const messages: Record<string, typeof ptMessages> = {
+  pt: ptMessages,
+  en: enMessages,
+};
+
+export const dynamic = 'force-static';
 
 export async function generateStaticParams() {
   return [{ locale: 'pt' }, { locale: 'en' }];
@@ -12,9 +20,9 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'common.seo' });
+  const seo = messages[locale as 'pt' | 'en'].common.seo;
   return {
-    title: `Projects | ${t('title')}`,
+    title: `Projects | ${seo.title}`,
     description:
       'Browse my portfolio of software development projects including backend systems, APIs, and full-stack applications.',
     alternates: {
