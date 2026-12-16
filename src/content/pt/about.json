@@ -15,16 +15,33 @@
     "title": "Meus Valores",
     "items": [
       { "title": "Qualidade", "description": "Código limpo, testável e manutenível" },
-      { "title": "Aprendizado Contínuo", "description": "Sempre buscando novas tecnologias e melhores práticas" },
-      { "title": "Colaboração", "description": "Trabalho em equipe, mentoria e compartilhamento de conhecimento" },
-      { "title": "Entrega de Valor", "description": "Foco no resultado real para o negócio e usuário" }
+      {
+        "title": "Aprendizado Contínuo",
+        "description": "Sempre buscando novas tecnologias e melhores práticas"
+      },
+      {
+        "title": "Colaboração",
+        "description": "Trabalho em equipe, mentoria e compartilhamento de conhecimento"
+      },
+      {
+        "title": "Entrega de Valor",
+        "description": "Foco no resultado real para o negócio e usuário"
+      }
     ]
   },
   "education": {
     "title": "Formação",
     "items": [
-      { "degree": "Bacharelado em Ciência da Computação", "institution": "Universidade", "year": "2010" },
-      { "degree": "Pós-graduação em Arquitetura de Software", "institution": "Instituição", "year": "2015" }
+      {
+        "degree": "Bacharelado em Ciência da Computação",
+        "institution": "Universidade",
+        "year": "2010"
+      },
+      {
+        "degree": "Pós-graduação em Arquitetura de Software",
+        "institution": "Instituição",
+        "year": "2015"
+      }
     ]
   },
   "certifications": {

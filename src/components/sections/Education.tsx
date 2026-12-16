@@ -1,15 +1,15 @@
-'use client'
+'use client';
 
-import { motion } from 'framer-motion'
-import { useTranslations } from 'next-intl'
-import { GraduationCap, Award } from 'lucide-react'
+import { motion } from 'framer-motion';
+import { useTranslations } from 'next-intl';
+import { GraduationCap, Award } from 'lucide-react';
 
 interface EducationProps {
-  locale: 'pt' | 'en'
+  locale: 'pt' | 'en';
 }
 
 export default function Education({ locale }: EducationProps) {
-  const t = useTranslations('about.education')
+  const t = useTranslations('about.education');
 
   return (
     <section className="py-20 lg:py-32" aria-labelledby="education-heading">
@@ -18,14 +18,17 @@ export default function Education({ locale }: EducationProps) {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
-          className="text-center mb-16"
+          className="mb-16 text-center"
         >
-          <h2 id="education-heading" className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
+          <h2
+            id="education-heading"
+            className="text-foreground mb-4 text-3xl font-bold sm:text-4xl"
+          >
             {t('title')}
           </h2>
         </motion.div>
 
-        <div className="max-w-3xl mx-auto space-y-8">
+        <div className="mx-auto max-w-3xl space-y-8">
           {t('items').map((edu, index) => (
             <motion.article
               key={edu.degree}
@@ -33,23 +36,23 @@ export default function Education({ locale }: EducationProps) {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: '-100px' }}
               transition={{ duration: 0.5, delay: index * 0.1, ease: 'easeOut' }}
-              className="relative pl-8 border-l-2 border-border"
+              className="border-border relative border-l-2 pl-8"
             >
-              <div className="absolute -left-3 top-1 w-6 h-6 rounded-full bg-primary flex items-center justify-center">
-                <GraduationCap className="h-3.5 w-3.5 text-primary-foreground" aria-hidden="true" />
+              <div className="bg-primary absolute top-1 -left-3 flex h-6 w-6 items-center justify-center rounded-full">
+                <GraduationCap className="text-primary-foreground h-3.5 w-3.5" aria-hidden="true" />
               </div>
-              <div className="flex items-baseline gap-3 mb-2">
-                <h3 className="text-xl font-semibold text-foreground">{edu.degree}</h3>
-                <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium">
+              <div className="mb-2 flex items-baseline gap-3">
+                <h3 className="text-foreground text-xl font-semibold">{edu.degree}</h3>
+                <span className="bg-primary/10 text-primary rounded-full px-3 py-1 text-sm font-medium">
                   {edu.year}
                 </span>
               </div>
               <p className="text-muted-foreground">{edu.institution}</p>
-              {edu.details && <p className="text-sm text-muted-foreground mt-1">{edu.details}</p>}
+              {edu.details && <p className="text-muted-foreground mt-1 text-sm">{edu.details}</p>}
             </motion.article>
           ))}
         </div>
       </div>
     </section>
-  )
+  );
 }

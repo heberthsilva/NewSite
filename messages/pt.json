@@ -1,0 +1,335 @@
+{
+  "common": {
+    "navigation": {
+      "home": "Início",
+      "about": "Sobre",
+      "projects": "Projetos",
+      "skills": "Habilidades",
+      "experience": "Experiência",
+      "contact": "Contato",
+      "resume": "Currículo"
+    },
+    "seo": {
+      "title": "Heberth Silva - FullStack Developer",
+      "description": "Senior FullStack Developer especializado em Backend (C#, .NET, Node.js) com 15+ anos de experiência."
+    },
+    "theme": {
+      "light": "Claro",
+      "dark": "Escuro",
+      "system": "Sistema"
+    },
+    "language": {
+      "pt": "Português",
+      "en": "English"
+    },
+    "actions": {
+      "viewProject": "Ver Projeto",
+      "viewCode": "Ver Código",
+      "downloadCV": "Baixar CV",
+      "contactMe": "Entre em Contato",
+      "sendMessage": "Enviar Mensagem",
+      "loading": "Carregando...",
+      "tryAgain": "Tentar Novamente"
+    },
+    "labels": {
+      "name": "Nome",
+      "email": "E-mail",
+      "subject": "Assunto",
+      "message": "Mensagem",
+      "required": "Obrigatório"
+    },
+    "footer": {
+      "rights": "Todos os direitos reservados",
+      "builtWith": "Construído com",
+      "deployedOn": "Hospedado no"
+    }
+  },
+  "home": {
+    "hero": {
+      "greeting": "Olá, sou",
+      "name": "Heberth Silva",
+      "title": "Senior FullStack Developer",
+      "subtitle": "Especializado em desenvolvimento Backend com C#, .NET e Node.js. 15+ anos construindo sistemas escaláveis, APIs de alta performance e arquiteturas distribuídas.",
+      "ctaPrimary": "Ver Projetos",
+      "ctaSecondary": "Entrar em Contato",
+      "scrollHint": "Role para baixo"
+    },
+    "stats": [
+      { "value": "15+", "label": "Anos de Experiência" },
+      { "value": "50+", "label": "Projetos Entregues" },
+      { "value": "20+", "label": "Tecnologias Dominadas" },
+      { "value": "8+", "label": "Empresas" }
+    ],
+    "featuredProjects": {
+      "title": "Projetos em Destaque",
+      "subtitle": "Uma seleção dos meus trabalhos mais recentes e relevantes",
+      "viewAll": "Ver Todos os Projetos"
+    },
+    "skillsHighlight": {
+      "title": "Principais Tecnologias",
+      "subtitle": "Ferramentas e linguagens que uso no dia a dia",
+      "viewAll": "Ver Todas as Habilidades"
+    },
+    "cta": {
+      "title": "Vamos trabalhar juntos?",
+      "description": "Estou sempre aberto a novas oportunidades, colaborações e conversas técnicas.",
+      "button": "Entrar em Contato"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Sobre Mim",
+      "subtitle": "Conheça minha jornada e valores como desenvolvedor"
+    },
+    "bio": {
+      "title": "Minha História",
+      "paragraphs": [
+        "Sou um Senior FullStack Developer com mais de 15 anos de experiência no desenvolvimento de software, especializado em Backend com foco em C#, .NET e Node.js.",
+        "Ao longo da minha carreira, tive a oportunidade de trabalhar em diferentes setores — fintech, healthtech, e-commerce e telecomunicações — liderando equipes técnicas, arquitetando soluções escaláveis e entregando produtos de alto impacto.",
+        "Minha paixão está em resolver problemas complexos através de código limpo, arquitetura bem pensada e boas práticas de engenharia. Acredito que software de qualidade nasce da combinação de excelência técnica com entendimento profundo do domínio do negócio."
+      ]
+    },
+    "values": {
+      "title": "Valores que me guiam",
+      "items": [
+        {
+          "name": "Excelência Técnica",
+          "description": "Código limpo, testável e manutenível. Sigo princípios SOLID, Clean Architecture e Domain-Driven Design."
+        },
+        {
+          "name": "Aprendizado Contínuo",
+          "description": "Mantenho-me atualizado com as últimas tecnologias e práticas. O aprendizado nunca para."
+        },
+        {
+          "name": "Colaboração",
+          "description": "Acredito no poder do trabalho em equipe. Code reviews, pair programming e mentoria fazem parte do meu dia a dia."
+        },
+        {
+          "name": "Pragmatismo",
+          "description": "Escolho a ferramenta certa para o problema. Não há silver bullets, apenas trade-offs bem entendidos."
+        },
+        {
+          "name": "Ownership",
+          "description": "Assumo responsabilidade total pelo que entrego — do design à produção, incluindo monitoramento e manutenção."
+        },
+        {
+          "name": "Comunicação Clara",
+          "description": "Traduz complexidade técnica para stakeholders não-técnicos. Documentação viva e decisões bem documentadas."
+        }
+      ]
+    },
+    "education": {
+      "title": "Educação",
+      "items": [
+        {
+          "degree": "Bacharelado em Ciência da Computação",
+          "institution": "Universidade Federal do Rio de Janeiro (UFRJ)",
+          "year": "2009",
+          "details": "Ênfase em Engenharia de Software e Sistemas Distribuídos"
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certificações",
+      "items": [
+        { "name": "AWS Certified Solutions Architect - Associate", "year": "2023" },
+        { "name": "Microsoft Certified: Azure Developer Associate", "year": "2022" },
+        { "name": "Certified Kubernetes Administrator (CKA)", "year": "2021" },
+        { "name": "Scrum Master Certified (SMC)", "year": "2019" }
+      ]
+    }
+  },
+  "projects": {
+    "hero": {
+      "title": "Projetos",
+      "subtitle": "Portfólio de projetos desenvolvidos ao longo da carreira"
+    },
+    "filters": {
+      "all": "Todos",
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "fullstack": "FullStack",
+      "mobile": "Mobile",
+      "devops": "DevOps"
+    },
+    "categories": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "fullstack": "FullStack",
+      "mobile": "Mobile",
+      "devops": "DevOps"
+    },
+    "status": {
+      "production": "Em Produção",
+      "development": "Em Desenvolvimento",
+      "archived": "Arquivado",
+      "openSource": "Open Source"
+    },
+    "techStack": "Stack Tecnológica",
+    "viewDetails": "Ver Detalhes",
+    "viewLive": "Ver Online",
+    "viewCode": "Ver Código"
+  },
+  "skills": {
+    "hero": {
+      "title": "Habilidades Técnicas",
+      "subtitle": "Tecnologias, ferramentas e metodologias que domino"
+    },
+    "proficiencyScale": {
+      "title": "Escala de Proficiência"
+    },
+    "categories": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "databases": "Bancos de Dados",
+      "cloud": "Cloud & DevOps",
+      "tools": "Ferramentas",
+      "methodologies": "Metodologias"
+    },
+    "levels": {
+      "expert": "Especialista",
+      "advanced": "Avançado",
+      "intermediate": "Intermediário",
+      "beginner": "Iniciante"
+    }
+  },
+  "experience": {
+    "hero": {
+      "title": "Experiência Profissional",
+      "subtitle": "Minha trajetória profissional e principais conquistas"
+    },
+    "current": "Atual",
+    "responsibilities": "Principais Responsabilidades",
+    "achievements": "Conquistas",
+    "technologies": "Tecnologias Utilizadas"
+  },
+  "contact": {
+    "hero": {
+      "title": "Entre em Contato",
+      "subtitle": "Estou aberto a novas oportunidades e colaborações"
+    },
+    "directContact": {
+      "title": "Contato Direto"
+    },
+    "availability": {
+      "title": "Disponibilidade",
+      "status": "Disponível para novos projetos",
+      "details": [
+        "Resposta em até 24h",
+        "Aberto a trabalho remoto",
+        "Disponível para contratação PJ ou CLT"
+      ],
+      "location": "Belo Horizonte, MG - Brasil",
+      "timezone": "UTC-3 (Brasília)"
+    },
+    "form": {
+      "title": "Envie uma mensagem",
+      "success": "Mensagem enviada com sucesso! Entrarei em contato em breve.",
+      "error": "Erro ao enviar mensagem. Tente novamente mais tarde."
+    },
+    "labels": {
+      "name": "Nome",
+      "email": "E-mail",
+      "subject": "Assunto",
+      "message": "Mensagem"
+    },
+    "buttons": {
+      "loading": "Enviando...",
+      "sendMessage": "Enviar Mensagem"
+    }
+  },
+  "resume": {
+    "hero": {
+      "title": "Currículo",
+      "subtitle": "Resumo profissional completo para download"
+    },
+    "downloadPdf": "Baixar PDF",
+    "print": "Imprimir",
+    "sections": {
+      "summary": {
+        "title": "Resumo Profissional",
+        "content": "Senior FullStack Developer com mais de 15 anos de experiência no desenvolvimento de software, especializado em Backend com foco em C#, .NET e Node.js. Ao longo da minha carreira, tive a oportunidade de trabalhar em diferentes setores — fintech, healthtech, e-commerce e telecomunicações — liderando equipes técnicas, arquitetando soluções escaláveis e entregando produtos de alto impacto."
+      },
+      "experience": {
+        "title": "Experiência Profissional",
+        "items": [
+          {
+            "role": "Senior Software Engineer",
+            "company": "NanoCapital",
+            "period": "2023 - Presente",
+            "description": "Liderança técnica no desenvolvimento de plataformas financeiras de alta performance. Arquitetura de microsserviços, otimização de performance, mentoria de equipe."
+          },
+          {
+            "role": "FullStack Specialist",
+            "company": "Base2",
+            "period": "2021 - 2023",
+            "description": "Desenvolvimento de soluções full-stack para clientes enterprise. Modernização de aplicações legadas, implementação de CI/CD, code review."
+          },
+          {
+            "role": "Tech Lead",
+            "company": "FCamara",
+            "period": "2019 - 2021",
+            "description": "Liderança de equipe de desenvolvimento .NET. Arquitetura de sistemas distribuídos, migração para cloud, adoção de práticas DevOps."
+          }
+        ]
+      },
+      "education": {
+        "title": "Educação",
+        "items": [
+          {
+            "degree": "Pós-graduação em Arquitetura de Software",
+            "institution": "FIAP",
+            "year": "2020"
+          },
+          {
+            "degree": "Bacharelado em Sistemas de Informação",
+            "institution": "UNIP",
+            "year": "2010"
+          }
+        ]
+      },
+      "certifications": {
+        "title": "Certificações",
+        "items": [
+          "Microsoft Certified: Azure Developer Associate",
+          "AWS Certified Solutions Architect - Associate",
+          "Certified Kubernetes Administrator (CKA)",
+          "Professional Scrum Master I (PSM I)"
+        ]
+      },
+      "technicalSkills": {
+        "title": "Competências Técnicas",
+        "categories": [
+          {
+            "name": "Backend",
+            "skills": "C#, .NET, .NET Framework, ASP.NET Core, Node.js, TypeScript, Java, PHP"
+          },
+          {
+            "name": "Frontend",
+            "skills": "React, React Native, Angular, HTML5, CSS3, JavaScript, Tailwind CSS, Bootstrap"
+          },
+          {
+            "name": "Databases",
+            "skills": "SQL Server, PostgreSQL, MySQL, MongoDB, Redis, Entity Framework, Dapper"
+          },
+          {
+            "name": "Cloud & DevOps",
+            "skills": "Azure, AWS, Docker, Kubernetes, CI/CD, GitHub Actions, Terraform, Linux"
+          },
+          {
+            "name": "Architecture",
+            "skills": "Microservices, Clean Architecture, DDD, SOLID, Event-Driven, CQRS, REST, GraphQL"
+          }
+        ]
+      },
+      "languages": {
+        "title": "Idiomas",
+        "items": [
+          { "name": "Português", "level": "Nativo" },
+          { "name": "Inglês", "level": "Avançado (C1)" },
+          { "name": "Espanhol", "level": "Intermediário" }
+        ]
+      }
+    }
+  }
+}

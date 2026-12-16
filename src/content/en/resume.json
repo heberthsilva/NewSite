@@ -96,12 +96,30 @@
     "technicalSkills": {
       "title": "Technical Skills",
       "categories": [
-        { "category": "Languages", "skills": "C#, .NET, TypeScript, JavaScript, Java, PHP, Python, SQL" },
-        { "category": "Frameworks", "skills": "ASP.NET Core, Entity Framework, NEST JS, React, Angular, Node.js" },
-        { "category": "Databases", "skills": "SQL Server, PostgreSQL, MySQL, Oracle, MongoDB, MariaDB, Redis" },
-        { "category": "Cloud & DevOps", "skills": "AWS, Azure, Docker, Kubernetes, GitHub Actions, Azure DevOps, CI/CD" },
-        { "category": "Methodologies", "skills": "Scrum, Kanban, TDD, Clean Architecture, SOLID, Design Patterns, ITIL" },
-        { "category": "Tools", "skills": "Git, GitLab, Jira, Figma, VS Code, Rider, Postman, Swagger" }
+        {
+          "category": "Languages",
+          "skills": "C#, .NET, TypeScript, JavaScript, Java, PHP, Python, SQL"
+        },
+        {
+          "category": "Frameworks",
+          "skills": "ASP.NET Core, Entity Framework, NEST JS, React, Angular, Node.js"
+        },
+        {
+          "category": "Databases",
+          "skills": "SQL Server, PostgreSQL, MySQL, Oracle, MongoDB, MariaDB, Redis"
+        },
+        {
+          "category": "Cloud & DevOps",
+          "skills": "AWS, Azure, Docker, Kubernetes, GitHub Actions, Azure DevOps, CI/CD"
+        },
+        {
+          "category": "Methodologies",
+          "skills": "Scrum, Kanban, TDD, Clean Architecture, SOLID, Design Patterns, ITIL"
+        },
+        {
+          "category": "Tools",
+          "skills": "Git, GitLab, Jira, Figma, VS Code, Rider, Postman, Swagger"
+        }
       ]
     },
     "languages": {

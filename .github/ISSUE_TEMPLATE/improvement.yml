@@ -1,7 +1,7 @@
 name: Improvement / Refactor
 description: Suggest a code improvement, refactor, or technical debt reduction
-title: "[IMPROVEMENT]: "
-labels: ["improvement", "refactor", "needs-triage"]
+title: '[IMPROVEMENT]: '
+labels: ['improvement', 'refactor', 'needs-triage']
 body:
   - type: markdown
     attributes:
@@ -13,7 +13,7 @@ body:
     attributes:
       label: Current State
       description: What is the current implementation or situation?
-      placeholder: "Currently, the code does X..."
+      placeholder: 'Currently, the code does X...'
     validations:
       required: true
 
@@ -22,7 +22,7 @@ body:
     attributes:
       label: Proposed Improvement
       description: What would you like to change and why?
-      placeholder: "I propose to refactor X to Y because..."
+      placeholder: 'I propose to refactor X to Y because...'
     validations:
       required: true
 

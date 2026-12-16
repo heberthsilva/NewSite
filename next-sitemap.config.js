@@ -7,11 +7,9 @@ module.exports = {
   robotsTxtOptions: {
     policies: [
       { userAgent: '*', allow: '/' },
-      { userAgent: '*', disallow: ['/api/', '/_next/', '/*.json$', '/*.xml$'] }
+      { userAgent: '*', disallow: ['/api/', '/_next/', '/*.json$', '/*.xml$'] },
     ],
-    additionalSitemaps: [
-      'https://heberthsilva.com/sitemap.xml'
-    ]
+    additionalSitemaps: ['https://heberthsilva.com/sitemap.xml'],
   },
   sitemapSize: 5000,
   changefreq: 'monthly',
@@ -20,12 +18,12 @@ module.exports = {
   alternateRefs: [
     { href: 'https://heberthsilva.com', hreflang: 'x-default' },
     { href: 'https://heberthsilva.com/pt', hreflang: 'pt' },
-    { href: 'https://heberthsilva.com/en', hreflang: 'en' }
+    { href: 'https://heberthsilva.com/en', hreflang: 'en' },
   ],
   transform: async (config, path) => {
-    const priority = path === '/' ? 1.0 : 0.8
-    const changefreq = path === '/' ? 'weekly' : 'monthly'
-    
+    const priority = path === '/' ? 1.0 : 0.8;
+    const changefreq = path === '/' ? 'weekly' : 'monthly';
+
     return {
       loc: path,
       changefreq,
@@ -34,8 +32,8 @@ module.exports = {
       alternateRefs: [
         { href: `https://heberthsilva.com${path}`, hreflang: 'x-default' },
         { href: `https://heberthsilva.com/pt${path}`, hreflang: 'pt' },
-        { href: `https://heberthsilva.com/en${path}`, hreflang: 'en' }
-      ]
-    }
-  }
-}
+        { href: `https://heberthsilva.com/en${path}`, hreflang: 'en' },
+      ],
+    };
+  },
+};

@@ -1,7 +1,7 @@
 name: Bug Report
 description: Report a bug or issue
-title: "[BUG]: "
-labels: ["bug", "needs-triage"]
+title: '[BUG]: '
+labels: ['bug', 'needs-triage']
 body:
   - type: markdown
     attributes:
@@ -13,7 +13,7 @@ body:
     attributes:
       label: Bug Description
       description: A clear and concise description of what the bug is.
-      placeholder: "When I do X, Y happens instead of Z..."
+      placeholder: 'When I do X, Y happens instead of Z...'
     validations:
       required: true
 
@@ -35,7 +35,7 @@ body:
     attributes:
       label: Expected Behavior
       description: What you expected to happen
-      placeholder: "I expected..."
+      placeholder: 'I expected...'
     validations:
       required: true
 
@@ -44,7 +44,7 @@ body:
     attributes:
       label: Actual Behavior
       description: What actually happened
-      placeholder: "Instead, this happened..."
+      placeholder: 'Instead, this happened...'
     validations:
       required: true
 
@@ -95,14 +95,14 @@ body:
     attributes:
       label: Screenshots / Screen Recording
       description: Attach screenshots or a screen recording (Loom, etc.)
-      placeholder: "Drag and drop files here..."
+      placeholder: 'Drag and drop files here...'
 
   - type: textarea
     id: console
     attributes:
       label: Console Errors
       description: Paste any relevant console errors or logs
-      placeholder: "Error: ..."
+      placeholder: 'Error: ...'
 
   - type: dropdown
     id: severity

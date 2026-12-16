@@ -1,10 +1,10 @@
-'use client'
+'use client';
 
-import { HTMLAttributes, forwardRef } from 'react'
-import { cn } from '@/lib/utils'
+import { HTMLAttributes, forwardRef } from 'react';
+import { cn } from '@/lib/utils';
 
 interface ContainerProps extends HTMLAttributes<HTMLDivElement> {
-  size?: 'sm' | 'md' | 'lg' | 'xl' | 'full'
+  size?: 'sm' | 'md' | 'lg' | 'xl' | 'full';
 }
 
 const Container = forwardRef<HTMLDivElement, ContainerProps>(
@@ -14,8 +14,8 @@ const Container = forwardRef<HTMLDivElement, ContainerProps>(
       md: 'max-w-5xl',
       lg: 'max-w-7xl',
       xl: 'max-w-[90rem]',
-      full: 'max-full'
-    }
+      full: 'max-full',
+    };
 
     return (
       <div
@@ -25,10 +25,10 @@ const Container = forwardRef<HTMLDivElement, ContainerProps>(
       >
         {children}
       </div>
-    )
+    );
   }
-)
+);
 
-Container.displayName = 'Container'
+Container.displayName = 'Container';
 
-export { Container }
+export { Container };

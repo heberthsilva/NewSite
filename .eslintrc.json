@@ -12,11 +12,5 @@
     "react/display-name": "off",
     "jsx-a11y/anchor-is-valid": "off"
   },
-  "ignorePatterns": [
-    ".next/",
-    "out/",
-    "node_modules/",
-    "*.config.js",
-    "*.config.ts"
-  ]
+  "ignorePatterns": [".next/", "out/", "node_modules/", "*.config.js", "*.config.ts"]
 }

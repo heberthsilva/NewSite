@@ -25,22 +25,22 @@ export default async function NotFound({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: 'common.notFound' });
 
   return (
-    <div className="min-h-screen pt-16 flex items-center justify-center px-4">
-      <div className="text-center max-w-md mx-auto">
-        <h1 className="text-9xl font-bold text-primary/20 mb-4">404</h1>
-        <h2 className="text-3xl font-semibold text-foreground mb-4">{t('title')}</h2>
+    <div className="flex min-h-screen items-center justify-center px-4 pt-16">
+      <div className="mx-auto max-w-md text-center">
+        <h1 className="text-primary/20 mb-4 text-9xl font-bold">404</h1>
+        <h2 className="text-foreground mb-4 text-3xl font-semibold">{t('title')}</h2>
         <p className="text-muted-foreground mb-8">{t('description')}</p>
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+        <div className="flex flex-col justify-center gap-4 sm:flex-row">
           <Link
             href={`/${locale}`}
-            className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-semibold hover:bg-primary/90 transition-colors"
+            className="bg-primary text-primary-foreground hover:bg-primary/90 inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 font-semibold transition-colors"
           >
             <Home className="h-5 w-5" aria-hidden="true" />
             {t('backHome')}
           </Link>
           <button
             onClick={() => window.history.back()}
-            className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-border bg-background text-foreground font-semibold hover:bg-accent transition-colors"
+            className="border-border bg-background text-foreground hover:bg-accent inline-flex items-center justify-center gap-2 rounded-lg border px-6 py-3 font-semibold transition-colors"
           >
             <RotateCcw className="h-5 w-5" aria-hidden="true" />
             {t('goBack')}

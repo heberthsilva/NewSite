@@ -68,18 +68,18 @@ export default function FeaturedProjects({ locale }: FeaturedProjectsProps) {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
-          className="text-center mb-16"
+          className="mb-16 text-center"
         >
           <h2
             id="featured-projects-heading"
-            className="text-3xl sm:text-4xl font-bold text-foreground mb-4"
+            className="text-foreground mb-4 text-3xl font-bold sm:text-4xl"
           >
             {t('title')}
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">{t('subtitle')}</p>
+          <p className="text-muted-foreground mx-auto max-w-2xl text-lg">{t('subtitle')}</p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
           {projects.map((project, index) => (
             <motion.article
               key={project.id}
@@ -87,51 +87,51 @@ export default function FeaturedProjects({ locale }: FeaturedProjectsProps) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-100px' }}
               transition={{ duration: 0.5, delay: index * 0.1, ease: 'easeOut' }}
-              className="group relative rounded-2xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300"
+              className="group border-border bg-card hover:border-primary/50 relative rounded-2xl border p-6 transition-all duration-300 hover:shadow-xl"
             >
-              <div className="flex items-start justify-between gap-4 mb-4">
-                <div className="p-2 rounded-lg bg-primary/10 text-primary">
+              <div className="mb-4 flex items-start justify-between gap-4">
+                <div className="bg-primary/10 text-primary rounded-lg p-2">
                   {(() => {
                     const Icon = categoryIcons[project.category];
                     return <Icon className="h-5 w-5" aria-hidden="true" />;
                   })()}
                 </div>
-                <span className="text-xs font-medium px-2 py-1 rounded-full bg-accent/10 text-accent whitespace-nowrap">
+                <span className="bg-accent/10 text-accent rounded-full px-2 py-1 text-xs font-medium whitespace-nowrap">
                   {categoryLabels[project.category][locale]}
                 </span>
               </div>
 
-              <h3 className="text-xl font-semibold text-foreground mb-3 group-hover:text-primary transition-colors">
+              <h3 className="text-foreground group-hover:text-primary mb-3 text-xl font-semibold transition-colors">
                 {project.title}
               </h3>
 
-              <p className="text-muted-foreground text-sm leading-relaxed mb-4 line-clamp-3">
+              <p className="text-muted-foreground mb-4 line-clamp-3 text-sm leading-relaxed">
                 {project.description}
               </p>
 
-              <div className="flex flex-wrap gap-2 mb-6" role="list" aria-label="Technologies used">
+              <div className="mb-6 flex flex-wrap gap-2" role="list" aria-label="Technologies used">
                 {project.tech.slice(0, 5).map((tech) => (
                   <span
                     key={tech}
-                    className="px-2.5 py-1 text-xs font-medium rounded bg-muted text-muted-foreground border border-border"
+                    className="bg-muted text-muted-foreground border-border rounded border px-2.5 py-1 text-xs font-medium"
                     role="listitem"
                   >
                     {tech}
                   </span>
                 ))}
                 {project.tech.length > 5 && (
-                  <span className="px-2.5 py-1 text-xs font-medium rounded bg-muted text-muted-foreground border border-border">
+                  <span className="bg-muted text-muted-foreground border-border rounded border px-2.5 py-1 text-xs font-medium">
                     +{project.tech.length - 5}
                   </span>
                 )}
               </div>
 
-              <div className="flex items-center gap-4 pt-4 border-t border-border">
+              <div className="border-border flex items-center gap-4 border-t pt-4">
                 <Link
                   href={project.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-primary transition-colors"
+                  className="text-muted-foreground hover:text-primary flex items-center gap-2 text-sm font-medium transition-colors"
                   aria-label={`View ${project.title} on GitHub`}
                 >
                   <Github className="h-4 w-4" aria-hidden="true" />
@@ -139,7 +139,7 @@ export default function FeaturedProjects({ locale }: FeaturedProjectsProps) {
                 </Link>
                 <Link
                   href={`/${locale}/projects`}
-                  className="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-primary transition-colors"
+                  className="text-muted-foreground hover:text-primary flex items-center gap-2 text-sm font-medium transition-colors"
                 >
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
                   <span>{t('viewAll')}</span>
@@ -153,11 +153,11 @@ export default function FeaturedProjects({ locale }: FeaturedProjectsProps) {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
-          className="text-center mt-12"
+          className="mt-12 text-center"
         >
           <Link
             href={`/${locale}/projects`}
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-lg border border-border bg-background text-foreground font-semibold text-lg hover:bg-accent hover:border-primary transition-all duration-200"
+            className="border-border bg-background text-foreground hover:bg-accent hover:border-primary inline-flex items-center gap-2 rounded-lg border px-8 py-4 text-lg font-semibold transition-all duration-200"
           >
             {t('viewAll')}
             <ExternalLink className="h-5 w-5" aria-hidden="true" />

@@ -15,7 +15,7 @@ export default function Values({ locale }: ValuesProps) {
 
   return (
     <section
-      className="py-20 lg:py-32 bg-muted/30 border-y border-border"
+      className="bg-muted/30 border-border border-y py-20 lg:py-32"
       aria-labelledby="values-heading"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -23,14 +23,14 @@ export default function Values({ locale }: ValuesProps) {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
-          className="text-center mb-16"
+          className="mb-16 text-center"
         >
-          <h2 id="values-heading" className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
+          <h2 id="values-heading" className="text-foreground mb-4 text-3xl font-bold sm:text-4xl">
             {t('title')}
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {t('items').map((value, index) => (
             <motion.article
               key={value.title}
@@ -38,15 +38,15 @@ export default function Values({ locale }: ValuesProps) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-100px' }}
               transition={{ duration: 0.5, delay: index * 0.1, ease: 'easeOut' }}
-              className="p-6 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-lg transition-all duration-300 text-center"
+              className="border-border bg-card hover:border-primary/50 rounded-2xl border p-6 text-center transition-all duration-300 hover:shadow-lg"
             >
-              <div className="p-3 rounded-xl bg-primary/10 text-primary mb-4 inline-block">
+              <div className="bg-primary/10 text-primary mb-4 inline-block rounded-xl p-3">
                 {(() => {
                   const Icon = valueIcons[index];
                   return <Icon className="h-6 w-6" aria-hidden="true" />;
                 })()}
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-2">{value.title}</h3>
+              <h3 className="text-foreground mb-2 text-xl font-semibold">{value.title}</h3>
               <p className="text-muted-foreground">{value.description}</p>
             </motion.article>
           ))}

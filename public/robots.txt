@@ -1,15 +1,16 @@
-# Robots.txt for Heberth Silva Portfolio
+# *
 User-agent: *
 Allow: /
 
-# Sitemap
-Sitemap: https://heberthsilva.com/sitemap.xml
-
-# Disallow private/admin paths
+# *
+User-agent: *
 Disallow: /api/
 Disallow: /_next/
 Disallow: /*.json$
 Disallow: /*.xml$
 
-# Crawl-delay for polite crawling
-Crawl-delay: 10
+# Host
+Host: https://heberthsilva.com
+
+# Sitemaps
+Sitemap: https://heberthsilva.com/sitemap.xml

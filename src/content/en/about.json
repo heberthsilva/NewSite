@@ -15,7 +15,10 @@
     "title": "My Values",
     "items": [
       { "title": "Quality", "description": "Clean, testable, and maintainable code" },
-      { "title": "Continuous Learning", "description": "Always seeking new technologies and best practices" },
+      {
+        "title": "Continuous Learning",
+        "description": "Always seeking new technologies and best practices"
+      },
       { "title": "Collaboration", "description": "Teamwork, mentoring, and knowledge sharing" },
       { "title": "Value Delivery", "description": "Focus on real results for business and users" }
     ]
@@ -24,7 +27,11 @@
     "title": "Education",
     "items": [
       { "degree": "Bachelor's in Computer Science", "institution": "University", "year": "2010" },
-      { "degree": "Postgraduate in Software Architecture", "institution": "Institution", "year": "2015" }
+      {
+        "degree": "Postgraduate in Software Architecture",
+        "institution": "Institution",
+        "year": "2015"
+      }
     ]
   },
   "certifications": {

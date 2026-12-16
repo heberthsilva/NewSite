@@ -18,7 +18,17 @@
         "Redução de 60% no tempo de deploy com novos pipelines GitHub Actions",
         "Mentoria de 5 desenvolvedores júnior/pleno"
       ],
-      "tech": ["C#", ".NET 8", "Docker", "Kubernetes", "AWS", "Azure", "GitHub Actions", "PostgreSQL", "RabbitMQ"]
+      "tech": [
+        "C#",
+        ".NET 8",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Azure",
+        "GitHub Actions",
+        "PostgreSQL",
+        "RabbitMQ"
+      ]
     },
     {
       "id": "base2",

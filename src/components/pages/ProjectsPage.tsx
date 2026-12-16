@@ -118,7 +118,7 @@ export default function ProjectsPage({ locale }: ProjectsPageProps) {
   return (
     <div className="min-h-screen pt-16">
       <section
-        className="py-16 lg:py-24 bg-gradient-to-b from-primary/5 to-transparent"
+        className="from-primary/5 bg-gradient-to-b to-transparent py-16 lg:py-24"
         aria-labelledby="projects-hero-heading"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -126,15 +126,15 @@ export default function ProjectsPage({ locale }: ProjectsPageProps) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
-            className="text-center max-w-3xl mx-auto"
+            className="mx-auto max-w-3xl text-center"
           >
             <h1
               id="projects-hero-heading"
-              className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-foreground mb-6"
+              className="text-foreground mb-6 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl"
             >
               {t('hero.title')}
             </h1>
-            <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed">
+            <p className="text-muted-foreground text-lg leading-relaxed sm:text-xl">
               {t('hero.subtitle')}
             </p>
           </motion.div>
@@ -147,7 +147,7 @@ export default function ProjectsPage({ locale }: ProjectsPageProps) {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-100px' }}
-            className="flex flex-wrap justify-center gap-2 mb-12"
+            className="mb-12 flex flex-wrap justify-center gap-2"
             role="group"
             aria-label="Project filters"
           >
@@ -155,10 +155,10 @@ export default function ProjectsPage({ locale }: ProjectsPageProps) {
               <button
                 key={filter.id}
                 onClick={() => setActiveFilter(filter.id)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
+                className={`rounded-full px-4 py-2 text-sm font-medium transition-all duration-200 ${
                   activeFilter === filter.id
                     ? 'bg-primary text-primary-foreground shadow-md'
-                    : 'bg-card text-muted-foreground hover:bg-accent hover:text-foreground border border-border'
+                    : 'bg-card text-muted-foreground hover:bg-accent hover:text-foreground border-border border'
                 }`}
                 aria-pressed={activeFilter === filter.id}
               >
@@ -167,7 +167,7 @@ export default function ProjectsPage({ locale }: ProjectsPageProps) {
             ))}
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8" role="list">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8" role="list">
             <AnimatePresence mode="popLayout">
               {filteredProjects.map((project, index) => (
                 <motion.article
@@ -176,56 +176,56 @@ export default function ProjectsPage({ locale }: ProjectsPageProps) {
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={{ opacity: 0, y: -30, scale: 0.95 }}
                   transition={{ duration: 0.4, delay: index * 0.05, ease: 'easeOut' }}
-                  className="group relative rounded-2xl border border-border bg-card p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300 flex flex-col"
+                  className="group border-border bg-card hover:border-primary/50 relative flex flex-col rounded-2xl border p-6 transition-all duration-300 hover:shadow-xl"
                   role="listitem"
                 >
-                  <div className="flex items-start justify-between gap-4 mb-4">
-                    <div className="p-2 rounded-lg bg-primary/10 text-primary">
+                  <div className="mb-4 flex items-start justify-between gap-4">
+                    <div className="bg-primary/10 text-primary rounded-lg p-2">
                       {(() => {
                         const Icon = categoryIcons[project.category];
                         return <Icon className="h-5 w-5" aria-hidden="true" />;
                       })()}
                     </div>
-                    <span className="text-xs font-medium px-2 py-1 rounded-full bg-accent/10 text-accent whitespace-nowrap">
+                    <span className="bg-accent/10 text-accent rounded-full px-2 py-1 text-xs font-medium whitespace-nowrap">
                       {categoryLabels[project.category][locale]}
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-semibold text-foreground mb-3 group-hover:text-primary transition-colors">
+                  <h3 className="text-foreground group-hover:text-primary mb-3 text-xl font-semibold transition-colors">
                     {project.title}
                   </h3>
 
-                  <p className="text-muted-foreground text-sm leading-relaxed mb-4 flex-1">
+                  <p className="text-muted-foreground mb-4 flex-1 text-sm leading-relaxed">
                     {project.description}
                   </p>
 
                   <div
-                    className="flex flex-wrap gap-2 mb-6"
+                    className="mb-6 flex flex-wrap gap-2"
                     role="list"
                     aria-label="Technologies used"
                   >
                     {project.tech.slice(0, 5).map((tech) => (
                       <span
                         key={tech}
-                        className="px-2.5 py-1 text-xs font-medium rounded bg-muted text-muted-foreground border border-border"
+                        className="bg-muted text-muted-foreground border-border rounded border px-2.5 py-1 text-xs font-medium"
                         role="listitem"
                       >
                         {tech}
                       </span>
                     ))}
                     {project.tech.length > 5 && (
-                      <span className="px-2.5 py-1 text-xs font-medium rounded bg-muted text-muted-foreground border border-border">
+                      <span className="bg-muted text-muted-foreground border-border rounded border px-2.5 py-1 text-xs font-medium">
                         +{project.tech.length - 5}
                       </span>
                     )}
                   </div>
 
-                  <div className="flex items-center gap-4 pt-4 border-t border-border">
+                  <div className="border-border flex items-center gap-4 border-t pt-4">
                     <Link
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-primary transition-colors"
+                      className="text-muted-foreground hover:text-primary flex items-center gap-2 text-sm font-medium transition-colors"
                       aria-label={`View ${project.title} on GitHub`}
                     >
                       <Github className="h-4 w-4" aria-hidden="true" />
@@ -236,14 +236,14 @@ export default function ProjectsPage({ locale }: ProjectsPageProps) {
                         href={project.demo}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-primary transition-colors"
+                        className="text-muted-foreground hover:text-primary flex items-center gap-2 text-sm font-medium transition-colors"
                         aria-label={`View ${project.title} demo`}
                       >
                         <ExternalLink className="h-4 w-4" aria-hidden="true" />
                         <span>{locale === 'pt' ? 'Demo' : 'Demo'}</span>
                       </Link>
                     )}
-                    <span className="text-sm text-muted-foreground/60">{project.year}</span>
+                    <span className="text-muted-foreground/60 text-sm">{project.year}</span>
                   </div>
                 </motion.article>
               ))}
@@ -254,7 +254,7 @@ export default function ProjectsPage({ locale }: ProjectsPageProps) {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              className="text-center py-16 col-span-full"
+              className="col-span-full py-16 text-center"
             >
               <p className="text-muted-foreground">
                 {locale === 'pt'

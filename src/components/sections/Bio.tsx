@@ -1,14 +1,14 @@
-'use client'
+'use client';
 
-import { motion } from 'framer-motion'
-import { useTranslations } from 'next-intl'
+import { motion } from 'framer-motion';
+import { useTranslations } from 'next-intl';
 
 interface BioProps {
-  locale: 'pt' | 'en'
+  locale: 'pt' | 'en';
 }
 
 export default function Bio({ locale }: BioProps) {
-  const t = useTranslations('about.bio')
+  const t = useTranslations('about.bio');
 
   return (
     <section className="py-20 lg:py-32" aria-labelledby="bio-heading">
@@ -19,7 +19,7 @@ export default function Bio({ locale }: BioProps) {
           viewport={{ once: true, margin: '-100px' }}
           className="max-w-4xl"
         >
-          <h2 id="bio-heading" className="text-3xl sm:text-4xl font-bold text-foreground mb-8">
+          <h2 id="bio-heading" className="text-foreground mb-8 text-3xl font-bold sm:text-4xl">
             {t('title')}
           </h2>
           <div className="space-y-6 text-lg leading-relaxed">
@@ -39,5 +39,5 @@ export default function Bio({ locale }: BioProps) {
         </motion.div>
       </div>
     </section>
-  )
+  );
 }
