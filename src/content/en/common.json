@@ -43,5 +43,17 @@
   "seo": {
     "title": "Heberth Silva - FullStack Developer",
     "description": "FullStack Developer specialized in Backend (C#, .NET, Node.js) with 15+ years of experience. Senior Software Engineer at NanoCapital."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to home",
+    "goBack": "Go back"
+  },
+  "error": {
+    "title": "Internal server error",
+    "description": "An unexpected error occurred. Please try again later.",
+    "tryAgain": "Try again",
+    "backHome": "Back to home"
   }
 }

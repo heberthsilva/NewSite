@@ -1,30 +1,39 @@
-import { Inter, Geist_Mono } from 'next/font/google'
-import './globals.css'
-import { NextIntlClientProvider } from 'next-intl'
-import { getMessages } from 'next-intl/server'
-import Header from '@/components/layout/Header'
-import Footer from '@/components/layout/Footer'
-import { ThemeProvider } from '@/components/providers/ThemeProvider'
+import { Inter, Geist_Mono } from 'next/font/google';
+import '../globals.css';
+import { NextIntlClientProvider } from 'next-intl';
+import { getMessages } from 'next-intl/server';
+import Header from '@/components/layout/Header';
+import Footer from '@/components/layout/Footer';
+import { ThemeProvider } from '@/components/providers/ThemeProvider';
 
 const inter = Inter({
   subsets: ['latin'],
   variable: '--font-geist-sans',
   display: 'swap',
-})
+});
 
 const geistMono = Geist_Mono({
   subsets: ['latin'],
   variable: '--font-geist-mono',
   display: 'swap',
-})
+});
 
 export const metadata = {
   title: {
     default: 'Heberth Silva - FullStack Developer',
-    template: '%s | Heberth Silva'
+    template: '%s | Heberth Silva',
   },
-  description: 'Senior FullStack Developer specialized in Backend (C#, .NET, Node.js) with 15+ years of experience.',
-  keywords: ['FullStack Developer', 'C#', '.NET', 'Node.js', 'Backend', 'Software Engineer', 'Brazil'],
+  description:
+    'Senior FullStack Developer specialized in Backend (C#, .NET, Node.js) with 15+ years of experience.',
+  keywords: [
+    'FullStack Developer',
+    'C#',
+    '.NET',
+    'Node.js',
+    'Backend',
+    'Software Engineer',
+    'Brazil',
+  ],
   authors: [{ name: 'Heberth Silva' }],
   creator: 'Heberth Silva',
   publisher: 'Heberth Silva',
@@ -35,39 +44,42 @@ export const metadata = {
     url: 'https://heberthsilva.com',
     siteName: 'Heberth Silva - Portfolio',
     title: 'Heberth Silva - FullStack Developer',
-    description: 'Senior FullStack Developer specialized in Backend (C#, .NET, Node.js) with 15+ years of experience.',
+    description:
+      'Senior FullStack Developer specialized in Backend (C#, .NET, Node.js) with 15+ years of experience.',
     images: [
       {
         url: '/images/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Heberth Silva - Portfolio'
-      }
-    ]
+        alt: 'Heberth Silva - Portfolio',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Heberth Silva - FullStack Developer',
-    description: 'Senior FullStack Developer specialized in Backend (C#, .NET, Node.js) with 15+ years of experience.',
-    images: ['/images/og-image.png']
+    description:
+      'Senior FullStack Developer specialized in Backend (C#, .NET, Node.js) with 15+ years of experience.',
+    images: ['/images/og-image.png'],
   },
   alternates: {
     languages: {
-      'pt': '/pt',
-      'en': '/en',
-      'x-default': '/pt'
-    }
-  }
-}
+      pt: '/pt',
+      en: '/en',
+      'x-default': '/pt',
+    },
+  },
+};
 
 export default async function LocaleLayout({
   children,
-  params: { locale }
+  params,
 }: {
-  children: React.ReactNode
-  params: { locale: string }
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
 }) {
-  const messages = await getMessages()
+  const { locale } = await params;
+  const messages = await getMessages();
 
   return (
     <html lang={locale} suppressHydrationWarning>
@@ -87,5 +99,5 @@ export default async function LocaleLayout({
         </NextIntlClientProvider>
       </body>
     </html>
-  )
+  );
 }

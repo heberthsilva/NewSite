@@ -43,5 +43,17 @@
   "seo": {
     "title": "Heberth Silva - Desenvolvedor FullStack",
     "description": "Desenvolvedor FullStack especializado em Backend (C#, .NET, Node.js) com 15+ anos de experiência. Engenheiro de Software Sênior na NanoCapital."
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "A página que você procura não existe ou foi movida.",
+    "backHome": "Voltar ao início",
+    "goBack": "Voltar à página anterior"
+  },
+  "error": {
+    "title": "Erro interno do servidor",
+    "description": "Ocorreu um erro inesperado. Tente novamente mais tarde.",
+    "tryAgain": "Tentar novamente",
+    "backHome": "Voltar ao início"
   }
 }

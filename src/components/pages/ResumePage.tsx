@@ -1,27 +1,41 @@
-'use client'
+'use client';
 
-import { motion } from 'framer-motion'
-import { useTranslations } from 'next-intl'
-import { Download, Print, FileText, Building2, Award, GraduationCap, Code2, Globe, Database, Cpu, Layers, CheckCircle2 } from 'lucide-react'
+import { motion } from 'framer-motion';
+import { useTranslations } from 'next-intl';
+import {
+  Download,
+  Printer,
+  FileText,
+  Building2,
+  Award,
+  GraduationCap,
+  Code2,
+  Globe,
+  MapPin,
+  CheckCircle2,
+} from 'lucide-react';
 
 interface ResumePageProps {
-  locale: 'pt' | 'en'
+  locale: 'pt' | 'en';
 }
 
 export default function ResumePage({ locale }: ResumePageProps) {
-  const t = useTranslations('resume')
+  const t = useTranslations('resume');
 
   const handleDownloadPdf = () => {
-    window.print()
-  }
+    window.print();
+  };
 
   const handlePrint = () => {
-    window.print()
-  }
+    window.print();
+  };
 
   return (
     <div className="min-h-screen pt-16">
-      <section className="py-16 lg:py-24 bg-gradient-to-b from-primary/5 to-transparent" aria-labelledby="resume-hero-heading">
+      <section
+        className="py-16 lg:py-24 bg-gradient-to-b from-primary/5 to-transparent"
+        aria-labelledby="resume-hero-heading"
+      >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
             <motion.div
@@ -29,7 +43,10 @@ export default function ResumePage({ locale }: ResumePageProps) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease: 'easeOut' }}
             >
-              <h1 id="resume-hero-heading" className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-foreground mb-4">
+              <h1
+                id="resume-hero-heading"
+                className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-foreground mb-4"
+              >
                 {t('hero.title')}
               </h1>
               <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed">
@@ -53,7 +70,7 @@ export default function ResumePage({ locale }: ResumePageProps) {
                 onClick={handlePrint}
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-border bg-background text-foreground font-semibold hover:bg-accent hover:border-primary transition-all duration-200"
               >
-                <Print className="h-5 w-5" aria-hidden="true" />
+                <Printer className="h-5 w-5" aria-hidden="true" />
                 {t('print')}
               </button>
             </motion.div>
@@ -70,7 +87,10 @@ export default function ResumePage({ locale }: ResumePageProps) {
             transition={{ duration: 0.6, ease: 'easeOut' }}
           >
             <div className="mb-12 p-6 rounded-2xl border border-border bg-card">
-              <h2 id="resume-content-heading" className="text-2xl font-bold text-foreground mb-4 flex items-center gap-3">
+              <h2
+                id="resume-content-heading"
+                className="text-2xl font-bold text-foreground mb-4 flex items-center gap-3"
+              >
                 <FileText className="h-6 w-6 text-primary" aria-hidden="true" />
                 {t('sections.summary.title')}
               </h2>
@@ -85,7 +105,7 @@ export default function ResumePage({ locale }: ResumePageProps) {
                 { key: 'education', icon: GraduationCap, color: 'accent' },
                 { key: 'certifications', icon: Award, color: 'primary' },
                 { key: 'technicalSkills', icon: Code2, color: 'accent' },
-                { key: 'languages', icon: Globe, color: 'primary' }
+                { key: 'languages', icon: Globe, color: 'primary' },
               ].map((section, index) => (
                 <motion.section
                   key={section.key}
@@ -115,7 +135,10 @@ export default function ResumePage({ locale }: ResumePageProps) {
                           className="relative pl-8 border-l-2 border-border"
                         >
                           <div className="absolute -left-3 top-1 w-6 h-6 rounded-full bg-primary flex items-center justify-center">
-                            <Building2 className="h-3.5 w-3.5 text-primary-foreground" aria-hidden="true" />
+                            <Building2
+                              className="h-3.5 w-3.5 text-primary-foreground"
+                              aria-hidden="true"
+                            />
                           </div>
                           <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-3">
                             <h4 className="text-xl font-semibold text-foreground">{job.company}</h4>
@@ -130,8 +153,15 @@ export default function ResumePage({ locale }: ResumePageProps) {
                           </p>
                           <ul className="space-y-2" role="list">
                             {job.highlights.map((highlight: string, hIdx: number) => (
-                              <li key={hIdx} className="flex items-start gap-3 text-muted-foreground" role="listitem">
-                                <CheckCircle2 className="h-5 w-5 text-green-500 flex-shrink-0 mt-0.5" aria-hidden="true" />
+                              <li
+                                key={hIdx}
+                                className="flex items-start gap-3 text-muted-foreground"
+                                role="listitem"
+                              >
+                                <CheckCircle2
+                                  className="h-5 w-5 text-green-500 flex-shrink-0 mt-0.5"
+                                  aria-hidden="true"
+                                />
                                 <span>{highlight}</span>
                               </li>
                             ))}
@@ -159,7 +189,9 @@ export default function ResumePage({ locale }: ResumePageProps) {
                             </span>
                           </div>
                           <p className="text-muted-foreground mb-1">{edu.institution}</p>
-                          {edu.details && <p className="text-sm text-muted-foreground/80">{edu.details}</p>}
+                          {edu.details && (
+                            <p className="text-sm text-muted-foreground/80">{edu.details}</p>
+                          )}
                         </motion.article>
                       ))}
                     </div>
@@ -246,5 +278,5 @@ export default function ResumePage({ locale }: ResumePageProps) {
         </div>
       </section>
     </div>
-  )
+  );
 }

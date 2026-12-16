@@ -1,12 +1,12 @@
-'use client'
+'use client';
 
-import { motion } from 'framer-motion'
-import { useTranslations } from 'next-intl'
-import Link from 'next/link'
-import { Github, ExternalLink, Code2, Server, Globe, Database } from 'lucide-react'
+import { motion } from 'framer-motion';
+import { useTranslations } from 'next-intl';
+import Link from 'next/link';
+import { Github, ExternalLink, Code2, Server, Globe, Database } from 'lucide-react';
 
 interface FeaturedProjectsProps {
-  locale: 'pt' | 'en'
+  locale: 'pt' | 'en';
 }
 
 const categoryIcons: Record<string, typeof Code2> = {
@@ -14,49 +14,52 @@ const categoryIcons: Record<string, typeof Code2> = {
   frontend: Globe,
   fullstack: Code2,
   devops: Database,
-  study: Code2
-}
+  study: Code2,
+};
 
 const categoryLabels: Record<string, { pt: string; en: string }> = {
   backend: { pt: 'Backend', en: 'Backend' },
   frontend: { pt: 'Frontend', en: 'Frontend' },
   fullstack: { pt: 'FullStack', en: 'FullStack' },
   devops: { pt: 'DevOps', en: 'DevOps' },
-  study: { pt: 'Estudos', en: 'Studies' }
-}
+  study: { pt: 'Estudos', en: 'Studies' },
+};
 
 export default function FeaturedProjects({ locale }: FeaturedProjectsProps) {
-  const t = useTranslations('home.featuredProjects')
+  const t = useTranslations('home.featuredProjects');
 
   const projects = [
     {
       id: 'crud-cep-csharp',
       title: 'CRUD CEP C#',
-      description: 'CRUD Imobiliário com busca por CEP integrado a APIs externas. Sistema completo de gestão de imóveis.',
+      description:
+        'CRUD Imobiliário com busca por CEP integrado a APIs externas. Sistema completo de gestão de imóveis.',
       tech: ['C#', '.NET', 'ViaCEP API', 'SQL Server', 'Entity Framework'],
       category: 'backend',
       github: 'https://github.com/heberthsilva/CRUD_CEP_CSharp',
-      featured: true
+      featured: true,
     },
     {
       id: 'sptrans-service',
       title: 'SPTRANS Service',
-      description: 'Microserviço para integração com a API da SPTRANS. Gerencia consumo de endpoints, validação e sincronização.',
+      description:
+        'Microserviço para integração com a API da SPTRANS. Gerencia consumo de endpoints, validação e sincronização.',
       tech: ['C#', '.NET 6', 'PostgreSQL', 'Docker', 'RabbitMQ', 'Redis'],
       category: 'backend',
       github: 'https://github.com/heberthsilva/sptrans-service',
-      featured: true
+      featured: true,
     },
     {
       id: 'servico-confirma-recarga',
       title: 'Confirma Recarga SPTRANS',
-      description: 'Serviço de background para confirmação de recargas. Processa filas, verifica status e atualiza banco de dados.',
+      description:
+        'Serviço de background para confirmação de recargas. Processa filas, verifica status e atualiza banco de dados.',
       tech: ['C#', '.NET', 'SPTRANS API', 'Background Services', 'PostgreSQL', 'RabbitMQ'],
       category: 'backend',
       github: 'https://github.com/heberthsilva/ServicoConfirmaRecargaSpTrans',
-      featured: true
-    }
-  ]
+      featured: true,
+    },
+  ];
 
   return (
     <section className="py-20 lg:py-32" aria-labelledby="featured-projects-heading">
@@ -67,12 +70,13 @@ export default function FeaturedProjects({ locale }: FeaturedProjectsProps) {
           viewport={{ once: true, margin: '-100px' }}
           className="text-center mb-16"
         >
-          <h2 id="featured-projects-heading" className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
+          <h2
+            id="featured-projects-heading"
+            className="text-3xl sm:text-4xl font-bold text-foreground mb-4"
+          >
             {t('title')}
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            {t('subtitle')}
-          </p>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">{t('subtitle')}</p>
         </motion.div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
@@ -87,7 +91,10 @@ export default function FeaturedProjects({ locale }: FeaturedProjectsProps) {
             >
               <div className="flex items-start justify-between gap-4 mb-4">
                 <div className="p-2 rounded-lg bg-primary/10 text-primary">
-                  <categoryIcons[project.category] className="h-5 w-5" aria-hidden="true" />
+                  {(() => {
+                    const Icon = categoryIcons[project.category];
+                    return <Icon className="h-5 w-5" aria-hidden="true" />;
+                  })()}
                 </div>
                 <span className="text-xs font-medium px-2 py-1 rounded-full bg-accent/10 text-accent whitespace-nowrap">
                   {categoryLabels[project.category][locale]}
@@ -158,5 +165,5 @@ export default function FeaturedProjects({ locale }: FeaturedProjectsProps) {
         </motion.div>
       </div>
     </section>
-  )
+  );
 }
