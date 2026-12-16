@@ -1,5 +1,7 @@
-import '@testing-library/jest-dom'
-import { vi } from 'vitest'
+import { vi, expect } from 'vitest'
+
+// Make expect available globally
+global.expect = expect
 
 // Mock next-intl
 vi.mock('next-intl', () => ({
