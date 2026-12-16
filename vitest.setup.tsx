@@ -1,14 +1,14 @@
-import { vi, expect } from 'vitest'
+import { vi, expect } from 'vitest';
 
 // Make expect available globally
-global.expect = expect
+global.expect = expect;
 
 // Mock next-intl
 vi.mock('next-intl', () => ({
   useTranslations: () => (key: string) => key,
   getTranslations: () => Promise.resolve((key: string) => key),
-  NextIntlClientProvider: ({ children }: { children: React.ReactNode }) => children
-}))
+  NextIntlClientProvider: ({ children }: { children: React.ReactNode }) => children,
+}));
 
 // Mock next/navigation
 vi.mock('next/navigation', () => ({
@@ -16,11 +16,11 @@ vi.mock('next/navigation', () => ({
     push: vi.fn(),
     replace: vi.fn(),
     prefetch: vi.fn(),
-    back: vi.fn()
+    back: vi.fn(),
   }),
   usePathname: () => '/pt',
-  useSearchParams: () => new URLSearchParams()
-}))
+  useSearchParams: () => new URLSearchParams(),
+}));
 
 // Mock framer-motion
 vi.mock('framer-motion', () => ({
@@ -36,32 +36,61 @@ vi.mock('framer-motion', () => ({
     button: ({ children, ...props }: any) => <button {...props}>{children}</button>,
     a: ({ children, ...props }: any) => <a {...props}>{children}</a>,
     ul: ({ children, ...props }: any) => <ul {...props}>{children}</ul>,
-    li: ({ children, ...props }: any) => <li {...props}>{children}</li>
+    li: ({ children, ...props }: any) => <li {...props}>{children}</li>,
   },
-  AnimatePresence: ({ children }: { children: React.ReactNode }) => children
-}))
+  AnimatePresence: ({ children }: { children: React.ReactNode }) => children,
+}));
 
 // Mock lucide-react
 vi.mock('lucide-react', () => {
   const icons = [
-    'Menu', 'X', 'Sun', 'Moon', 'Monitor', 'Globe', 'ChevronDown',
-    'ArrowRight', 'MousePointer2', 'Code2', 'Server', 'Database',
-    'Github', 'ExternalLink', 'Mail', 'Phone', 'Linkedin', 'Heart',
-    'Award', 'User', 'CheckCircle2', 'FolderGit2', 'Users',
-    'BookOpen', 'Layers', 'Cpu', 'Building2', 'MapPin', 'Calendar',
-    'Download', 'Print', 'FileText', 'GraduationCap', 'Send',
-    'Loader2', 'AlertCircle'
-  ]
-  
-  const mockIcons: Record<string, any> = {}
-  icons.forEach(name => {
+    'Menu',
+    'X',
+    'Sun',
+    'Moon',
+    'Monitor',
+    'Globe',
+    'ChevronDown',
+    'ArrowRight',
+    'MousePointer2',
+    'Code2',
+    'Server',
+    'Database',
+    'Github',
+    'ExternalLink',
+    'Mail',
+    'Phone',
+    'Linkedin',
+    'Heart',
+    'Award',
+    'User',
+    'CheckCircle2',
+    'FolderGit2',
+    'Users',
+    'BookOpen',
+    'Layers',
+    'Cpu',
+    'Building2',
+    'MapPin',
+    'Calendar',
+    'Download',
+    'Print',
+    'FileText',
+    'GraduationCap',
+    'Send',
+    'Loader2',
+    'AlertCircle',
+  ];
+
+  const mockIcons: Record<string, any> = {};
+  icons.forEach((name) => {
     mockIcons[name] = ({ className, ...props }: any) => (
       <svg className={className} {...props} data-testid={`icon-${name.toLowerCase()}`} />
-    )
-  })
-  
-  return mockIcons
-})
+    );
+  });
+
+  return mockIcons;
+});
 
 // Mock react-hook-form
 vi.mock('react-hook-form', () => ({
@@ -72,39 +101,39 @@ vi.mock('react-hook-form', () => ({
     formState: { errors: {} },
     watch: vi.fn(),
     setValue: vi.fn(),
-    getValues: vi.fn()
-  })
-}))
+    getValues: vi.fn(),
+  }),
+}));
 
 // Mock @hookform/resolvers/zod
 vi.mock('@hookform/resolvers/zod', () => ({
-  zodResolver: () => vi.fn()
-}))
+  zodResolver: () => vi.fn(),
+}));
 
 // Mock zod
 vi.mock('zod', () => ({
   z: {
     object: () => ({
       min: () => ({ message: '' }),
-      email: () => ({ message: '' })
+      email: () => ({ message: '' }),
     }),
     string: () => ({
       min: () => ({ message: '' }),
-      email: () => ({ message: '' })
-    })
-  }
-}))
+      email: () => ({ message: '' }),
+    }),
+  },
+}));
 
 // Global test utilities
 global.ResizeObserver = vi.fn().mockImplementation(() => ({
   observe: vi.fn(),
   unobserve: vi.fn(),
-  disconnect: vi.fn()
-}))
+  disconnect: vi.fn(),
+}));
 
 Object.defineProperty(window, 'matchMedia', {
   writable: true,
-  value: vi.fn().mockImplementation(query => ({
+  value: vi.fn().mockImplementation((query) => ({
     matches: false,
     media: query,
     onchange: null,
@@ -112,13 +141,13 @@ Object.defineProperty(window, 'matchMedia', {
     removeListener: vi.fn(),
     addEventListener: vi.fn(),
     removeEventListener: vi.fn(),
-    dispatchEvent: vi.fn()
-  }))
-})
+    dispatchEvent: vi.fn(),
+  })),
+});
 
 // Mock IntersectionObserver
 global.IntersectionObserver = vi.fn().mockImplementation(() => ({
   observe: vi.fn(),
   unobserve: vi.fn(),
-  disconnect: vi.fn()
-}))
+  disconnect: vi.fn(),
+}));
