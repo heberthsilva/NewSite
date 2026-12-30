@@ -25,7 +25,7 @@ A modern, responsive, multilingual portfolio website for Heberth Silva - Senior 
 - 🧪 **Tested**: Unit tests (Vitest), E2E tests (Playwright), Accessibility tests
 - 🔄 **CI/CD**: Automated linting, type-checking, testing, and deployment
 
-## 📁 Project Structure 
+## 📁 Project Structure
 
 ```
 NewSite/
